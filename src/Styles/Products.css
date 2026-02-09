@@ -1,0 +1,90 @@
+.welcome {
+
+    background-color: var(--overlay);
+    color: black;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+}
+
+.welcome:before {
+    content: '';
+    background: url('../assets/global-presence-thumbnail.jpg') no-repeat center center/cover;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+.welcome p{
+
+    text-shadow: 2px 2px 4px grey;
+
+}
+.welcome .content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 1rem;
+}
+
+.welcome .content p:first-child {
+    font-style: italic;
+    font-size: .9rem;
+}
+
+.welcome .content p:nth-child(2) {
+    font-size: 1.9rem;
+}
+
+.welcome .content p:nth-child(3) {
+    font-size: 5rem;
+    font-weight: 700;
+}
+
+
+.welcome .content p:nth-child(4) {
+    font-size: 2.2rem;
+    font-style: italic;
+}
+.productsbtn .button{
+margin: 20px;
+
+}
+.welcome .button {
+    margin: 1rem 0;
+    width: 300px;
+    background-color: var(--secondary-color);
+    border: 1px solid var(--secondary-color);
+    color: #333;
+}
+
+
+.welcome .button:hover {
+    background-color: var(--secondary-dark);
+    border: 1px solid var(--secondary-dark);
+}
+
+@media screen and (max-width:940px) {
+    .welcome .content p:nth-child(3) {
+        font-size: 2.6rem;
+    }
+
+    .welcome .content p:nth-child(4) {
+        font-size: 1.6rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+

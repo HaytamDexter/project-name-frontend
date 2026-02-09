@@ -1,0 +1,52 @@
+body {
+    
+    
+    #app {
+     
+      border-radius: 4px;
+      padding: 20px;
+      
+  
+      .card {
+        width: 250px;
+        /* height: 300px;
+        overflow: auto;*/
+      }
+  
+      #circle-avatar {
+        display: grid;
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background-color: grey;
+        place-items: center;
+  
+        span {
+          font-size: 48px;
+          font-weight: bold;
+          color:  lightgrey;
+        }
+      }
+      #circle-avatar-logo{
+        display: grid;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: grey;
+        place-items: center;
+        span {
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            color: lightgrey;
+          }
+         
+
+      }  
+      #circle-avatar-logo:hover {
+        cursor: pointer; 
+      }
+      
+    }
+  }
+  

@@ -1,0 +1,61 @@
+ @import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;1,300&display=swap');
+
+
+.register-app{ background-color: white; 
+border-radius: 15px;
+width: 400px;
+height: 500px;
+margin: auto;
+margin-top: 100px;
+padding: 20px;
+box-shadow: 0px 14px 80px rgba(34, 35, 58, 0.2);
+
+}
+.container{   min-height: 100vh;
+    min-width:200vh ;
+   
+    background-color: rgb(34, 34, 34);
+}
+.register-app h1{
+    text-align: center;
+    margin: 0;
+    line-height: 1;
+    padding-bottom: 20px;
+  }
+
+.info>input{width: 90%;
+border-radius:5px;}
+
+h1,label{
+
+font-weight: 500;   
+font-family: 'Fira Sans', sans-serif;
+
+}
+
+
+* {
+    box-sizing: border-box;
+  }
+
+input:focus{ border-color: black;
+box-shadow: none;}
+
+
+forgot-password,
+.forgot-password a {
+  text-align: right;
+  font-size: 13px;
+  padding-top: 10px;
+  color: #7f7d7d;
+  margin: 0;
+}
+.forgot-password a {
+    color: #167bff;
+  }
+
+.box-info{display: flex;
+    justify-content: center;
+    
+
+}

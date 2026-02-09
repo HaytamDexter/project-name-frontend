@@ -1,0 +1,14 @@
+.sign-up-btn,.sign-in-btn{margin: 5px;}
+.search-btn{margin-right: 10px;}
+.bell{
+    color: white;
+    width: 20px;
+    height: 20px;
+}
+.bell:hover{
+    background-color: rgb(71, 72, 72); /* Change to whatever color you prefer */
+    border-radius: 50%; /* Makes the bell circular */
+    transition: background-color 0.3s ease; /* Smooth transition */
+    cursor: pointer;
+}
+  

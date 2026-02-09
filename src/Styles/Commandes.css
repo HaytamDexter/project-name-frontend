@@ -1,0 +1,205 @@
+/*.about {
+    background-color: #f8f8f8;
+    margin: auto;
+    padding: 8rem 1rem 0 1rem;
+    width: 100%;
+}
+
+.about .contain {
+    width: 1240px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.about h2 {
+    font-size: 3rem;
+}
+
+.about .col-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+}
+
+.about .col-2 p:first-of-type {
+    margin: 2rem 0;
+}
+
+.about .col-2 p:nth-child(4) {
+    font-size: 1.8rem;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.about button {
+    margin-top: 1rem;
+}
+
+@media screen and (max-width:940px) {
+    .about .contain {
+        grid-template-columns: 1fr;
+    }
+
+    .about .contain {
+        width: 100%;
+    }
+
+    .about .contain img {
+        padding: 0rem;
+        width: 90vw;
+    }
+
+    .about .contain .col-2 {
+        padding: 0;
+    }
+
+    .about button {
+        margin-bottom: 1rem;
+    }
+}*/
+
+
+
+  /*
+  .styled-list ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .styled-list li {
+    margin-bottom: 10px;
+    
+  }
+  .styled-list .list{
+display: flex;
+justify-content: space-around;
+
+  }
+  .styled-list li strong {
+    color: #333;
+    text-align: left;
+  }*/
+  .about {
+    
+    
+    
+    width: 100vw;
+}
+.styled-table {
+    width: 1240px;
+    border-collapse: collapse;
+    font-size: large;
+    margin-left: 18%;
+    }
+
+  .styled-table h2{
+
+ text-align: left;
+margin-bottom: 10px;
+  }
+  
+.styled-table td {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    margin-right:100px ;
+    /* Adjust column width */
+    width: 50%;
+  }
+  .styled-table th {
+    background-color: #f2f2f2;
+    border-bottom: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    /* Adjust column width */
+    width: 50%; /* This will make each column take up 50% of the table's width */
+  }
+  .styled-table .totaltd{
+
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+    
+    text-align: right;
+    /* Adjust column width */
+    width: 50%;
+    padding-left: 520px;
+
+    
+  }
+  .styled-table .totalth{
+
+    background-color: #f2f2f2;
+
+    border-bottom: 1px solid #ddd;
+    
+    text-align: right;
+    /* Adjust column width */
+    width: 50%;
+    padding-left: 520px;
+
+    
+  }
+  .styled-list{
+
+    display: flex;
+    justify-content: center;
+    width: 1240px;
+    margin-left: 18%;
+
+
+  }
+.styled-list .list{
+  border-right: 2px solid grey;
+  height: 100px;
+  background-color: black;
+  padding: 10px;
+  margin: 0;
+  list-style: none;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  justify-content: space-around; 
+   /* Adjust spacing as needed */
+  align-items: center;
+  
+      }
+.styled-list .list li{
+display: flex;
+flex-direction: column;
+
+      }     
+.styled-list .list:last-child {
+        border-right: none;
+    }
+
+.styled-list strong{
+
+  color: grey;
+}
+
+
+.styled-list b{
+
+  color: white;
+}
+
+@media screen and (max-width:1280px) {
+  
+  .styled-list{
+
+    width: 1150px;
+    margin-left: 5%;
+
+
+  }
+  .styled-table {
+    width:1150px;
+    
+    margin-left: 5%;
+    }
+  
+}

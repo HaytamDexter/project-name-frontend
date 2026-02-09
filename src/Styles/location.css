@@ -1,0 +1,26 @@
+.location-item {
+    height: 100px;
+    width: 200px;
+    background-color: grey;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 1.2rem;
+     /* Add this to horizontally center the content */
+}
+
+.current-location {
+    background-color: lightgrey;
+    color: black;
+    box-shadow: 0 0 10px rgb(248, 238, 238);
+    margin:10px;
+    
+
+   
+}
+
+.contentloc {
+    display: flex;
+    justify-content: space-around;
+}
